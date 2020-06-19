@@ -3,8 +3,8 @@ Contributors: quadlayers
 Donate link: https://quadlayers.com/portfolio/wp-menu-icons/
 Tags: wordpress menu, wp menu, wordpress menu icons, wp menu icons, menu icons, megamenu, mega menu
 Requires at least: 4.6
-Tested up to: 5.8
-Stable tag: 2.1.0
+Tested up to: 5.4.2
+Stable tag: 2.0.4
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -32,30 +32,6 @@ That's the reason why we've created WP Menu Icons, a plugin that doesn't presu
 After installation go to Appearance > Menus and include your wordpress menu icons.
 
 == Changelog ==
-
-= 2.1.0 =
-
-* WordPress compatibility
-
-= 2.0.9 =
-
-* WordPress compatibility
-
-= 2.0.8 =
-
-* QuadLayers dashboard widget
-
-= 2.0.7 =
-
-* WordPress compatibility
-
-= 2.0.6 =
-
-* WordPress 5.7.2 compatibility
-
-= 2.0.5 =
-
-* WordPress 5.5 compatibility
 
 = 2.0.4 =
 
