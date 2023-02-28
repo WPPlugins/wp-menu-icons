@@ -3,7 +3,7 @@
         'name' => 'quadlayers/wp-menu-icons',
         'pretty_version' => 'dev-master',
         'version' => 'dev-master',
-        'reference' => '363235ee9381444ab3e6b7788ba31fac264f4871',
+        'reference' => 'd7373fd237bca5d29e886ab574fbb7fc3fbe7308',
         'type' => 'project',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -49,7 +49,7 @@
         'quadlayers/wp-menu-icons' => array(
             'pretty_version' => 'dev-master',
             'version' => 'dev-master',
-            'reference' => '363235ee9381444ab3e6b7788ba31fac264f4871',
+            'reference' => 'd7373fd237bca5d29e886ab574fbb7fc3fbe7308',
             'type' => 'project',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
