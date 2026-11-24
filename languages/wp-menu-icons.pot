@@ -1,294 +1,334 @@
-#, fuzzy
+# Copyright (C) 2026 QuadLayers
+# This file is distributed under the GPLv3.
 msgid ""
 msgstr ""
-"Project-Id-Version: WP Menu Icons\n"
-"POT-Creation-Date: 2023-02-28 15:43-0300\n"
-"PO-Revision-Date: 2023-02-24 12:57-0300\n"
-"Last-Translator: \n"
-"Language-Team: \n"
+"Project-Id-Version: WP Menu Icons 3.4.7\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/wp-menu-icons\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
-"X-Generator: Poedit 3.2.2\n"
-"X-Poedit-Basepath: ..\n"
-"X-Poedit-Flags-xgettext: --add-comments=translators:\n"
-"X-Poedit-WPHeader: wp-menu-icons.php\n"
-"X-Poedit-SourceCharset: UTF-8\n"
-"X-Poedit-KeywordsList: __;_e;_n:1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;esc_attr__;"
-"esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;_n_noop:1,2;"
-"_nx_noop:3c,1,2;__ngettext_noop:1,2\n"
-"X-Poedit-SearchPath-0: .\n"
-"X-Poedit-SearchPathExcluded-0: *.min.js\n"
-"X-Poedit-SearchPathExcluded-1: vendor\n"
+"POT-Creation-Date: 2026-11-24T16:07:56+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: wp-menu-icons\n"
 
-#. translators: %s is the script handle.
-#: jetpack_vendor/automattic/jetpack-assets/src/class-assets.php:389
-#, php-format
-msgid "Script \"%s\" depends on wp-i18n but does not specify \"textdomain\""
-msgstr ""
-
-#. translators: 1: wp_default_scripts. 2: Name of the domain being aliased.
-#: jetpack_vendor/automattic/jetpack-assets/src/class-assets.php:554
-#, php-format
-msgid ""
-"Textdomain aliases should be registered before the %1$s hook. This notice "
-"was triggered by the %2$s domain."
-msgstr ""
-
-#: jetpack_vendor/quadlayers/wp-dashboard-widget-news/src/Load.php:71
-msgid ""
-"Hi! We are Quadlayers! We’re a team of international people who have been "
-"working in the WordPress sphere for the last ten years."
-msgstr ""
-
-#: jetpack_vendor/quadlayers/wp-dashboard-widget-news/src/Load.php:74
-msgid "More products"
-msgstr ""
-
-#: jetpack_vendor/quadlayers/wp-dashboard-widget-news/src/Load.php:97
-msgid "Untitled"
-msgstr ""
-
-#: jetpack_vendor/quadlayers/wp-dashboard-widget-news/src/Load.php:125
-msgid "Read more like this on our blog"
-msgstr ""
-
-#: jetpack_vendor/quadlayers/wp-dashboard-widget-news/src/Load.php:148
-#: jetpack_vendor/quadlayers/wp-dashboard-widget-news/src/Load.php:154
-msgid ""
-"An error has occurred, which probably means the feed is down. Try again later"
-msgstr ""
-
-#: jetpack_vendor/quadlayers/wp-notice-plugin-promote/src/Load.php:296
-#, php-format
-msgid "Unknow notice index %s"
-msgstr ""
-
-#: jetpack_vendor/quadlayers/wp-notice-plugin-promote/src/Load.php:300
-#, php-format
-msgid "Notice index %s removed"
-msgstr ""
-
-#: jetpack_vendor/quadlayers/wp-notice-plugin-promote/src/Traits/PluginActions.php:36
-msgid "Activate"
-msgstr ""
-
-#: jetpack_vendor/quadlayers/wp-notice-plugin-promote/src/Traits/PluginActions.php:43
-msgid "Install"
-msgstr ""
-
-#: lib/class-backend.php:95
-msgid "Clear"
-msgstr ""
-
-#: lib/class-backend.php:96
-msgid "Clear color"
-msgstr ""
-
-#: lib/class-backend.php:97
-msgid "Default"
-msgstr ""
-
-#: lib/class-backend.php:98
-msgid "Select default color"
-msgstr ""
-
-#: lib/class-backend.php:99
-msgid "Select Color"
-msgstr ""
-
-#: lib/class-backend.php:100
-msgid "Color value"
-msgstr ""
-
-#: lib/class-backend.php:124
-msgid "Select"
-msgstr ""
-
-#: lib/class-backend.php:125
-msgid "Color"
-msgstr ""
-
-#: lib/class-backend.php:157 lib/class-backend.php:258
-msgid "Save"
-msgstr ""
-
-#: lib/class-backend.php:192
-msgid "Close media panel"
-msgstr ""
-
-#: lib/class-backend.php:203
-msgid "Mega Menu"
-msgstr ""
-
-#: lib/class-backend.php:211
-msgid "Featured Image"
-msgstr ""
-
-#: lib/class-backend.php:218
-#, php-format
-msgid "Search in %s."
-msgstr ""
-
-#: lib/class-backend.php:221
-msgid "Search..."
-msgstr ""
-
-#: lib/class-backend.php:234
-msgid "Deselect"
-msgstr ""
-
-#: lib/class-backend.php:242
-msgid "Icon"
-msgstr ""
-
-#: lib/class-backend.php:246
-msgid "Saved"
-msgstr ""
-
-#: lib/class-backend.php:259
-msgid "Remove"
-msgstr ""
-
-#: lib/class-backend.php:284
-msgid "Hide Label"
-msgstr ""
-
-#: lib/class-backend.php:286
-msgid "No"
-msgstr ""
-
-#: lib/class-backend.php:287
-msgid "Yes"
-msgstr ""
-
-#: lib/class-backend.php:291
-msgid "Position"
-msgstr ""
-
-#: lib/class-backend.php:293
-msgid "Before"
-msgstr ""
-
-#: lib/class-backend.php:294
-msgid "After"
-msgstr ""
-
-#: lib/class-backend.php:298
-msgid "Vertical Align"
-msgstr ""
-
-#: lib/class-backend.php:300
-msgid "Top"
-msgstr ""
-
-#: lib/class-backend.php:301
-msgid "Middle"
-msgstr ""
-
-#: lib/class-backend.php:302
-msgid "Bottom"
-msgstr ""
-
-#: lib/class-backend.php:306
-msgid "Size"
-msgstr ""
-
-#: vendor_packages/wp-notice-plugin-promote.php:24
-msgid ""
-"Social Chat allows your users to start a conversation from your website "
-"directly to your WhatsApp phone number with one click."
-msgstr ""
-
-#: vendor_packages/wp-notice-plugin-promote.php:31
-msgid ""
-"Instagram Feed Gallery is the most user-friendly Instagram plugin for "
-"WordPress. It was built to simplify the integration, to reduce time to have "
-"sites updated and to be on track with social media that shows best growing "
-"indicators."
-msgstr ""
-
-#: vendor_packages/wp-notice-plugin-promote.php:43
-#, php-format
-msgid "Hello! Thank you for choosing the %s plugin!"
-msgstr ""
-
-#: vendor_packages/wp-notice-plugin-promote.php:48
-msgid ""
-"Could you please give it a 5-star rating on WordPress?. Your feedback will "
-"boost our motivation and help us promote and continue to improve this "
-"product."
-msgstr ""
-
-#: vendor_packages/wp-notice-plugin-promote.php:51
-msgid "Yes, of course!"
-msgstr ""
-
-#: vendor_packages/wp-notice-plugin-promote.php:56
-msgid "Report a bug"
-msgstr ""
-
-#: vendor_packages/wp-notice-plugin-promote.php:64
-msgid "Purchase Now"
-msgstr ""
-
-#: vendor_packages/wp-notice-plugin-promote.php:70
-msgid "Hello! We have a special gift!"
-msgstr ""
-
-#: vendor_packages/wp-notice-plugin-promote.php:75
-#, php-format
-msgid ""
-"Today we want to make you a special gift. Using the coupon code %1$s before "
-"the next 48 hours you can get a 20 percent discount on the premium version "
-"of the %2$s plugin."
-msgstr ""
-
-#: vendor_packages/wp-notice-plugin-promote.php:83
-#: vendor_packages/wp-notice-plugin-promote.php:101
-#: vendor_packages/wp-notice-plugin-promote.php:119
-msgid "More info!"
-msgstr ""
-
-#: vendor_packages/wp-notice-plugin-promote.php:93
-#: vendor_packages/wp-notice-plugin-promote.php:111
-#, php-format
-msgid "Hello! We want to invite you to try our %s plugin!"
-msgstr ""
-
-#: vendor_packages/wp-plugin-table-links.php:8
-msgid "Settings"
-msgstr ""
-
-#: vendor_packages/wp-plugin-table-links.php:13
-msgid "Premium"
-msgstr ""
-
-#: vendor_packages/wp-plugin-table-links.php:18
-msgid "Support"
-msgstr ""
-
-#: vendor_packages/wp-plugin-table-links.php:23
-msgid "Documentation"
-msgstr ""
-
-#. Plugin Name of the plugin/theme
+#. Plugin Name of the plugin
+#: wp-menu-icons.php:4
 msgid "WP Menu Icons"
 msgstr ""
 
-#. Plugin URI of the plugin/theme
-msgid "https://quadlayers.com/portfolio/wp-menu-icons/"
+#. Plugin URI of the plugin
+#: wp-menu-icons.php:5
+msgid "https://quadlayers.com/products/wp-menu-icons/"
 msgstr ""
 
-#. Description of the plugin/theme
+#. Description of the plugin
+#: wp-menu-icons.php:6
 msgid "Add icons to your menu items."
 msgstr ""
 
-#. Author of the plugin/theme
+#. Author of the plugin
+#: wp-menu-icons.php:9
 msgid "QuadLayers"
 msgstr ""
 
-#. Author URI of the plugin/theme
+#. Author URI of the plugin
+#: wp-menu-icons.php:10
 msgid "https://quadlayers.com"
+msgstr ""
+
+#: lib/api/rest/endpoints/backend/libraries/class-get.php:21
+msgid "No libraries found."
+msgstr ""
+
+#: lib/api/rest/endpoints/backend/libraries/class-get.php:28
+#, php-format
+msgid "The library %s was not found."
+msgstr ""
+
+#: lib/api/rest/endpoints/backend/settings/class-post.php:17
+msgid "Body is not set."
+msgstr ""
+
+#: lib/controllers/class-backend.php:170
+#: lib/controllers/class-backend.php:171
+#: build/backend/js/index.js:46
+msgid "Welcome"
+msgstr ""
+
+#: lib/controllers/class-backend.php:178
+#: lib/controllers/class-backend.php:179
+#: vendor_packages/wp-plugin-table-links.php:9
+#: build/backend/js/index.js:46
+msgid "Settings"
+msgstr ""
+
+#: lib/controllers/class-backend.php:186
+#: lib/controllers/class-backend.php:187
+#: vendor_packages/wp-plugin-table-links.php:14
+#: build/backend/js/index.js:46
+msgid "Premium"
+msgstr ""
+
+#: lib/controllers/class-backend.php:194
+#: lib/controllers/class-backend.php:195
+#: build/backend/js/index.js:46
+msgid "Suggestions"
+msgstr ""
+
+#: vendor_packages/wp-notice-plugin-promote.php:30
+msgid "Turn more visitors into customers."
+msgstr ""
+
+#: vendor_packages/wp-notice-plugin-promote.php:39
+msgid "Social Chat allows your users to start a conversation from your website directly to your WhatsApp phone number with one click."
+msgstr ""
+
+#: vendor_packages/wp-notice-plugin-promote.php:52
+msgid "Add TikTok videos in minutes."
+msgstr ""
+
+#: vendor_packages/wp-notice-plugin-promote.php:61
+msgid "Display TikTok videos on your WordPress site with responsive galleries, custom layouts, and an engaging lightbox popup."
+msgstr ""
+
+#: vendor_packages/wp-notice-plugin-promote.php:75
+msgid "Enjoying WP Menu Icons?"
+msgstr ""
+
+#: vendor_packages/wp-notice-plugin-promote.php:83
+msgid "A quick 5-star review helps us keep improving the plugin and supporting users like you. It only takes 2 seconds — thank you!"
+msgstr ""
+
+#: vendor_packages/wp-notice-plugin-promote.php:86
+msgid "Report a bug"
+msgstr ""
+
+#: vendor_packages/wp-notice-plugin-promote.php:94
+#: build/backend/js/index.js:46
+msgid "Purchase Now"
+msgstr ""
+
+#: vendor_packages/wp-notice-plugin-promote.php:103
+msgid "Save 20% today!"
+msgstr ""
+
+#: vendor_packages/wp-notice-plugin-promote.php:112
+#, php-format
+msgid "Today we have a special gift for you. Use the coupon code %1$s within the next 48 hours to receive a %2$s discount on the premium version of the %3$s plugin."
+msgstr ""
+
+#: vendor_packages/wp-plugin-table-links.php:21
+#: build/backend/js/index.js:46
+msgid "Support"
+msgstr ""
+
+#: vendor_packages/wp-plugin-table-links.php:26
+#: build/backend/js/index.js:46
+msgid "Documentation"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Demo"
+msgstr ""
+
+#: build/backend/js/index.js:46
+#, js-format
+msgid "Hello! We are Quadlayers, and we're currently enhancing our %s product. We're expanding its features to provide you with an even better experience. Stay tuned for the updates!"
+msgstr ""
+
+#: build/backend/js/index.js:46
+#, js-format
+msgid "Thank you for choosing our %s plugin for WordPress! Here you can see our demo and test the features we offer in the premium version."
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "View demo"
+msgstr ""
+
+#: build/backend/js/index.js:46
+#, js-format
+msgid "If you have any doubt or you find any issue don't hesitate to contact us through our ticket system or join our community to meet other %s users."
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Submit ticket"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Community"
+msgstr ""
+
+#: build/backend/js/index.js:46
+#, js-format
+msgid "If you want to get in touch with other %s users or be aware of our promotional discounts join our community now."
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Join our community"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Drag & Drop to Upload File"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Select archive"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Default"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Libraries Manager"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Help us to boost this plugin and <a>enjoy Premium benefits!</a>"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Delete"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Activate Libraries"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Uncheck to disable libraries in navigation menu."
+msgstr ""
+
+#: build/backend/js/index.js:46
+#: build/navmenu/js/index.js:2
+msgid "Save"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Unlock the capabilities of WP Menu Icons PRO, which allows you to upload your own custom icon libraries."
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "IcoMoon"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "The premium version allows you to seamlessly integrates with the IcoMoon app, enabling you to upload their custom icon sets directly in to your site."
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "IcoMoon is a versatile icon management tool that provides a collection of vector icons and a platform to generate custom icon fonts or SVG sprites. It allows users to choose from thousands of free icons or import their own designs, and then convert them into scalable vector graphics or icon fonts."
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "IcoMoon's icon fonts are resolution-independent, ensuring sharp display on high-resolution screens, and offer the advantage of being smaller in file size compared to traditional image files. The tool is highly appreciated by web designers and developers for its user-friendly interface, customization options, and for improving the efficiency of their design workflow."
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Fontello"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "The premium version also allows you to upload Fontello fonts, enabling you to upload their custom icon sets directly in to your site."
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Fontello is a free online tool that allows you to combine icons from different sets, convert them into web fonts or vector graphics, and customize them to suit their needs."
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "It offers a wide range of icons from various collections, including Font Awesome, Entypo, and Typicons, among others. Users can select the icons they need, adjust their sizes, and download them in various formats such as SVG, EOT, TTF, WOFF, or as a CSS file. Fontello is particularly useful for web developers and designers as it simplifies the process of using vector images in web design, making it easier to create responsive and visually appealing websites."
+msgstr ""
+
+#: build/components/js/index.js:2
+#, js-format
+msgid "Search in %s"
+msgstr ""
+
+#: build/components/js/index.js:2
+msgid "Featured Image"
+msgstr ""
+
+#: build/components/js/index.js:2
+msgid "Close media panel"
+msgstr ""
+
+#: build/components/js/index.js:2
+msgid "Loading…"
+msgstr ""
+
+#: build/components/js/index.js:2
+msgid "Deselect"
+msgstr ""
+
+#: build/navmenu/js/index.js:2
+msgid "Hide Label"
+msgstr ""
+
+#: build/navmenu/js/index.js:2
+msgid "No"
+msgstr ""
+
+#: build/navmenu/js/index.js:2
+msgid "Yes"
+msgstr ""
+
+#: build/navmenu/js/index.js:2
+msgid "Position"
+msgstr ""
+
+#: build/navmenu/js/index.js:2
+msgid "Before"
+msgstr ""
+
+#: build/navmenu/js/index.js:2
+msgid "After"
+msgstr ""
+
+#: build/navmenu/js/index.js:2
+msgid "Vertical Align"
+msgstr ""
+
+#: build/navmenu/js/index.js:2
+msgid "Size"
+msgstr ""
+
+#: build/navmenu/js/index.js:2
+msgid "Icon"
+msgstr ""
+
+#: build/navmenu/js/index.js:2
+msgid "Saved"
+msgstr ""
+
+#: build/navmenu/js/index.js:2
+msgid "Remove"
+msgstr ""
+
+#: build/navmenu/js/index.js:2
+msgid "The library does not contain icons"
+msgstr ""
+
+#: build/navmenu/js/index.js:2
+msgid "There are no active libraries."
+msgstr ""
+
+#: build/store/js/index.js:1
+msgid "The created instance does not contain a valid store."
+msgstr ""
+
+#: build/store/js/index.js:1
+msgid "The library has been created successfully."
+msgstr ""
+
+#: build/store/js/index.js:1
+#, js-format
+msgid "%s succesfully deleted!"
+msgstr ""
+
+#: build/store/js/index.js:1
+msgid "Settings saved."
 msgstr ""

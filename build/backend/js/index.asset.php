@@ -1,1 +1,1 @@
-<?php return array('dependencies' => array('backbone', 'jquery', 'underscore', 'wp-color-picker-alpha', 'wp-util'), 'version' => '9704acb90bd53e436a10');
+<?php return array('dependencies' => array('lodash', 'react', 'wp-api-fetch', 'wp-components', 'wp-compose', 'wp-data', 'wp-editor', 'wp-element', 'wp-hooks', 'wp-i18n', 'wp-notices', 'wpmi-components', 'wpmi-store'), 'version' => 'e59fc340dde0d2bc10a2');

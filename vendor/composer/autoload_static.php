@@ -4,46 +4,124 @@
 
 namespace Composer\Autoload;
 
-class ComposerStaticInitd10aa366748916c00c3f1e86021f52c7
+class ComposerStaticInitf02c9f5fcc01d117f1e1a6889557689f
 {
     public static $files = array (
         '3773ef3f09c37da5478d578e32b03a4b' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-assets/actions.php',
     );
 
     public static $prefixLengthsPsr4 = array (
-        'Q' => 
+        'Q' =>
         array (
             'QuadLayers\\WP_Plugin_Table_Links\\' => 33,
+            'QuadLayers\\WP_Plugin_Suggestions\\' => 33,
+            'QuadLayers\\WP_Plugin_Install_Tab\\' => 33,
+            'QuadLayers\\WP_Notice_Plugin_Required\\' => 37,
             'QuadLayers\\WP_Notice_Plugin_Promote\\' => 36,
             'QuadLayers\\WP_Dashboard_Widget_News\\' => 36,
+            'QuadLayers\\PluginFeedback\\' => 26,
+        ),
+        'A' =>
+        array (
+            'Automattic\\Jetpack\\Autoloader\\' => 30,
         ),
     );
 
     public static $prefixDirsPsr4 = array (
-        'QuadLayers\\WP_Plugin_Table_Links\\' => 
+        'QuadLayers\\WP_Plugin_Table_Links\\' =>
         array (
             0 => __DIR__ . '/../..' . '/jetpack_vendor/quadlayers/wp-plugin-table-links/src',
         ),
-        'QuadLayers\\WP_Notice_Plugin_Promote\\' => 
+        'QuadLayers\\WP_Plugin_Suggestions\\' =>
+        array (
+            0 => __DIR__ . '/../..' . '/jetpack_vendor/quadlayers/wp-plugin-suggestions/src',
+        ),
+        'QuadLayers\\WP_Plugin_Install_Tab\\' =>
+        array (
+            0 => __DIR__ . '/../..' . '/jetpack_vendor/quadlayers/wp-plugin-install-tab/src',
+        ),
+        'QuadLayers\\WP_Notice_Plugin_Required\\' =>
+        array (
+            0 => __DIR__ . '/../..' . '/jetpack_vendor/quadlayers/wp-notice-plugin-required/src',
+        ),
+        'QuadLayers\\WP_Notice_Plugin_Promote\\' =>
         array (
             0 => __DIR__ . '/../..' . '/jetpack_vendor/quadlayers/wp-notice-plugin-promote/src',
         ),
-        'QuadLayers\\WP_Dashboard_Widget_News\\' => 
+        'QuadLayers\\WP_Dashboard_Widget_News\\' =>
         array (
             0 => __DIR__ . '/../..' . '/jetpack_vendor/quadlayers/wp-dashboard-widget-news/src',
+        ),
+        'QuadLayers\\PluginFeedback\\' =>
+        array (
+            0 => __DIR__ . '/..' . '/franmastromarino/wp-plugin-feedback/src',
+        ),
+        'Automattic\\Jetpack\\Autoloader\\' =>
+        array (
+            0 => __DIR__ . '/..' . '/automattic/jetpack-autoloader/src',
         ),
     );
 
     public static $classMap = array (
         'Automattic\\Jetpack\\Assets' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-assets/src/class-assets.php',
+        'Automattic\\Jetpack\\Assets\\Script_Data' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-assets/src/class-script-data.php',
         'Automattic\\Jetpack\\Assets\\Semver' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-assets/src/class-semver.php',
+        'Automattic\\Jetpack\\Assets\\Shared_Stores_Assets' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-assets/src/class-shared-stores-assets.php',
+        'Automattic\\Jetpack\\Autoloader\\AutoloadFileWriter' => __DIR__ . '/..' . '/automattic/jetpack-autoloader/src/AutoloadFileWriter.php',
+        'Automattic\\Jetpack\\Autoloader\\AutoloadGenerator' => __DIR__ . '/..' . '/automattic/jetpack-autoloader/src/AutoloadGenerator.php',
+        'Automattic\\Jetpack\\Autoloader\\AutoloadProcessor' => __DIR__ . '/..' . '/automattic/jetpack-autoloader/src/AutoloadProcessor.php',
+        'Automattic\\Jetpack\\Autoloader\\CustomAutoloaderPlugin' => __DIR__ . '/..' . '/automattic/jetpack-autoloader/src/CustomAutoloaderPlugin.php',
+        'Automattic\\Jetpack\\Autoloader\\ManifestGenerator' => __DIR__ . '/..' . '/automattic/jetpack-autoloader/src/ManifestGenerator.php',
         'Automattic\\Jetpack\\Composer\\Manager' => __DIR__ . '/..' . '/automattic/jetpack-composer-plugin/src/class-manager.php',
         'Automattic\\Jetpack\\Composer\\Plugin' => __DIR__ . '/..' . '/automattic/jetpack-composer-plugin/src/class-plugin.php',
         'Automattic\\Jetpack\\Constants' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-constants/src/class-constants.php',
+        'Automattic\\Jetpack\\CookieState' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-status/src/class-cookiestate.php',
+        'Automattic\\Jetpack\\Errors' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-status/src/class-errors.php',
+        'Automattic\\Jetpack\\Files' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-status/src/class-files.php',
+        'Automattic\\Jetpack\\IP\\Utils' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-ip/src/class-utils.php',
+        'Automattic\\Jetpack\\Modules' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-status/src/class-modules.php',
+        'Automattic\\Jetpack\\Paths' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-status/src/class-paths.php',
+        'Automattic\\Jetpack\\Status' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-status/src/class-status.php',
+        'Automattic\\Jetpack\\Status\\Cache' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-status/src/class-cache.php',
+        'Automattic\\Jetpack\\Status\\Host' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-status/src/class-host.php',
+        'Automattic\\Jetpack\\Status\\Request' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-status/src/class-request.php',
+        'Automattic\\Jetpack\\Status\\Visitor' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-status/src/class-visitor.php',
         'Composer\\InstalledVersions' => __DIR__ . '/..' . '/composer/InstalledVersions.php',
-        'QuadLayers\\WPMI\\Backend' => __DIR__ . '/../..' . '/lib/class-backend.php',
-        'QuadLayers\\WPMI\\Frontend' => __DIR__ . '/../..' . '/lib/class-frontend.php',
+        'QuadLayers\\PluginFeedback\\AjaxHandler' => __DIR__ . '/..' . '/franmastromarino/wp-plugin-feedback/src/AjaxHandler.php',
+        'QuadLayers\\PluginFeedback\\Client' => __DIR__ . '/..' . '/franmastromarino/wp-plugin-feedback/src/Client.php',
+        'QuadLayers\\PluginFeedback\\Collector' => __DIR__ . '/..' . '/franmastromarino/wp-plugin-feedback/src/Collector.php',
+        'QuadLayers\\PluginFeedback\\Load' => __DIR__ . '/..' . '/franmastromarino/wp-plugin-feedback/src/Load.php',
+        'QuadLayers\\PluginFeedback\\Request' => __DIR__ . '/..' . '/franmastromarino/wp-plugin-feedback/src/Request.php',
+        'QuadLayers\\PluginFeedback\\Scripts' => __DIR__ . '/..' . '/franmastromarino/wp-plugin-feedback/src/Scripts.php',
+        'QuadLayers\\PluginFeedback\\Validator' => __DIR__ . '/..' . '/franmastromarino/wp-plugin-feedback/src/Validator.php',
+        'QuadLayers\\WPMI\\Api\\Rest\\Endpoints\\Backend\\Base' => __DIR__ . '/../..' . '/lib/api/rest/endpoints/backend/class-base.php',
+        'QuadLayers\\WPMI\\Api\\Rest\\Endpoints\\Backend\\Libraries\\Get' => __DIR__ . '/../..' . '/lib/api/rest/endpoints/backend/libraries/class-get.php',
+        'QuadLayers\\WPMI\\Api\\Rest\\Endpoints\\Backend\\Navmenu\\Get' => __DIR__ . '/../..' . '/lib/api/rest/endpoints/backend/navmenu/class-get.php',
+        'QuadLayers\\WPMI\\Api\\Rest\\Endpoints\\Backend\\Settings\\Delete' => __DIR__ . '/../..' . '/lib/api/rest/endpoints/backend/settings/class-delete.php',
+        'QuadLayers\\WPMI\\Api\\Rest\\Endpoints\\Backend\\Settings\\Get' => __DIR__ . '/../..' . '/lib/api/rest/endpoints/backend/settings/class-get.php',
+        'QuadLayers\\WPMI\\Api\\Rest\\Endpoints\\Backend\\Settings\\Post' => __DIR__ . '/../..' . '/lib/api/rest/endpoints/backend/settings/class-post.php',
+        'QuadLayers\\WPMI\\Api\\Rest\\Endpoints\\Base' => __DIR__ . '/../..' . '/lib/api/rest/endpoints/class-base.php',
+        'QuadLayers\\WPMI\\Api\\Rest\\Endpoints\\Route' => __DIR__ . '/../..' . '/lib/api/rest/endpoints/interface-route.php',
+        'QuadLayers\\WPMI\\Api\\Rest\\Routes_Library' => __DIR__ . '/../..' . '/lib/api/rest/class-routes-library.php',
+        'QuadLayers\\WPMI\\Controllers\\Backend' => __DIR__ . '/../..' . '/lib/controllers/class-backend.php',
+        'QuadLayers\\WPMI\\Controllers\\Frontend' => __DIR__ . '/../..' . '/lib/controllers/class-frontend.php',
+        'QuadLayers\\WPMI\\Controllers\\Libraries' => __DIR__ . '/../..' . '/lib/controllers/class-libraries.php',
+        'QuadLayers\\WPMI\\Controllers\\Navmenu' => __DIR__ . '/../..' . '/lib/controllers/class-navmenu.php',
+        'QuadLayers\\WPMI\\Entities\\Libraries\\Base' => __DIR__ . '/../..' . '/lib/entities/libraries/class-base.php',
+        'QuadLayers\\WPMI\\Entities\\Libraries\\Dashicons' => __DIR__ . '/../..' . '/lib/entities/libraries/class-dashicons.php',
+        'QuadLayers\\WPMI\\Entities\\Libraries\\Elegant_Icons' => __DIR__ . '/../..' . '/lib/entities/libraries/class-elegant-icons.php',
+        'QuadLayers\\WPMI\\Entities\\Libraries\\Elusive' => __DIR__ . '/../..' . '/lib/entities/libraries/class-elusive.php',
+        'QuadLayers\\WPMI\\Entities\\Libraries\\Fontawesome' => __DIR__ . '/../..' . '/lib/entities/libraries/class-fontawesome.php',
+        'QuadLayers\\WPMI\\Entities\\Libraries\\Fontello' => __DIR__ . '/../..' . '/lib/entities/libraries/class-fontello.php',
+        'QuadLayers\\WPMI\\Entities\\Libraries\\Foundation' => __DIR__ . '/../..' . '/lib/entities/libraries/class-foundation.php',
+        'QuadLayers\\WPMI\\Entities\\Libraries\\Icomoon' => __DIR__ . '/../..' . '/lib/entities/libraries/class-icomoon.php',
+        'QuadLayers\\WPMI\\Entities\\Libraries\\Library' => __DIR__ . '/../..' . '/lib/entities/libraries/interface-library.php',
+        'QuadLayers\\WPMI\\Entities\\Libraries\\Themify' => __DIR__ . '/../..' . '/lib/entities/libraries/class-themify.php',
         'QuadLayers\\WPMI\\Menu_Item_Custom_Fields_Walker' => __DIR__ . '/../..' . '/lib/class-menu-item-custom-fields-walker.php',
+        'QuadLayers\\WPMI\\Models\\Base' => __DIR__ . '/../..' . '/lib/models/class-base.php',
+        'QuadLayers\\WPMI\\Models\\Libraries' => __DIR__ . '/../..' . '/lib/models/class-libraries.php',
+        'QuadLayers\\WPMI\\Models\\Navmenu' => __DIR__ . '/../..' . '/lib/models/class-navmenu.php',
+        'QuadLayers\\WPMI\\Models\\Settings' => __DIR__ . '/../..' . '/lib/models/class-settings.php',
         'QuadLayers\\WPMI\\Plugin' => __DIR__ . '/../..' . '/lib/class-plugin.php',
         'QuadLayers\\WP_Dashboard_Widget_News\\Load' => __DIR__ . '/../..' . '/jetpack_vendor/quadlayers/wp-dashboard-widget-news/src/Load.php',
         'QuadLayers\\WP_Notice_Plugin_Promote\\Load' => __DIR__ . '/../..' . '/jetpack_vendor/quadlayers/wp-notice-plugin-promote/src/Load.php',
@@ -53,15 +131,21 @@ class ComposerStaticInitd10aa366748916c00c3f1e86021f52c7
         'QuadLayers\\WP_Notice_Plugin_Promote\\Traits\\PluginActions' => __DIR__ . '/../..' . '/jetpack_vendor/quadlayers/wp-notice-plugin-promote/src/Traits/PluginActions.php',
         'QuadLayers\\WP_Notice_Plugin_Promote\\Traits\\PluginActionsLinks' => __DIR__ . '/../..' . '/jetpack_vendor/quadlayers/wp-notice-plugin-promote/src/Traits/PluginActionsLinks.php',
         'QuadLayers\\WP_Notice_Plugin_Promote\\Traits\\PluginDataByFile' => __DIR__ . '/../..' . '/jetpack_vendor/quadlayers/wp-notice-plugin-promote/src/Traits/PluginDataByFile.php',
+        'QuadLayers\\WP_Notice_Plugin_Required\\Load' => __DIR__ . '/../..' . '/jetpack_vendor/quadlayers/wp-notice-plugin-required/src/Load.php',
+        'QuadLayers\\WP_Notice_Plugin_Required\\Plugin' => __DIR__ . '/../..' . '/jetpack_vendor/quadlayers/wp-notice-plugin-required/src/Plugin.php',
+        'QuadLayers\\WP_Plugin_Install_Tab\\Load' => __DIR__ . '/../..' . '/jetpack_vendor/quadlayers/wp-plugin-install-tab/src/Load.php',
+        'QuadLayers\\WP_Plugin_Suggestions\\Load' => __DIR__ . '/../..' . '/jetpack_vendor/quadlayers/wp-plugin-suggestions/src/Load.php',
+        'QuadLayers\\WP_Plugin_Suggestions\\Page' => __DIR__ . '/../..' . '/jetpack_vendor/quadlayers/wp-plugin-suggestions/src/Page.php',
+        'QuadLayers\\WP_Plugin_Suggestions\\Table' => __DIR__ . '/../..' . '/jetpack_vendor/quadlayers/wp-plugin-suggestions/src/Table.php',
         'QuadLayers\\WP_Plugin_Table_Links\\Load' => __DIR__ . '/../..' . '/jetpack_vendor/quadlayers/wp-plugin-table-links/src/Load.php',
     );
 
     public static function getInitializer(ClassLoader $loader)
     {
         return \Closure::bind(function () use ($loader) {
-            $loader->prefixLengthsPsr4 = ComposerStaticInitd10aa366748916c00c3f1e86021f52c7::$prefixLengthsPsr4;
-            $loader->prefixDirsPsr4 = ComposerStaticInitd10aa366748916c00c3f1e86021f52c7::$prefixDirsPsr4;
-            $loader->classMap = ComposerStaticInitd10aa366748916c00c3f1e86021f52c7::$classMap;
+            $loader->prefixLengthsPsr4 = ComposerStaticInitf02c9f5fcc01d117f1e1a6889557689f::$prefixLengthsPsr4;
+            $loader->prefixDirsPsr4 = ComposerStaticInitf02c9f5fcc01d117f1e1a6889557689f::$prefixDirsPsr4;
+            $loader->classMap = ComposerStaticInitf02c9f5fcc01d117f1e1a6889557689f::$classMap;
 
         }, null, ClassLoader::class);
     }
